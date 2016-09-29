@@ -10,6 +10,11 @@
 
 ##configurazioni Alex
 
+##Alex pros
+gestione icone per json tramite stile Mapbox Studio
+
+##Alex cons
+solo zoom in e out come controlli
 
 ##Uber pros
 
